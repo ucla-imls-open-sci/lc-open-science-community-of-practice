@@ -11,12 +11,12 @@ exercises: 20
 ::::::
 
 :::::: objectives
-- Review common assessment methods  
+- Identify common methods for assessing community engagement, such as surveys and outreach assessments  
 - Select methods for evaluating engagement strategies  
 - Choose methods for evaluating the overall program  
 ::::::
 
-### Sample Program: Symposium or Conference  
+## Sample Program: Symposium or Conference  
 
 ::: callout
 **Case Study: Symposium**  
@@ -69,13 +69,47 @@ Explore these articles for strategies and ideas:
 
 Individually or in small groups, design one to three ways to assess engagement in your program.  
 
-- List the assessment method(s) you selected  
+- List the assessment method(s) you selected. Include at least one method that gives numbers (for example, attendance or survey ratings) and one that gives words (for example, open comments or interviews).  
 - Note which program or strategies you would evaluate  
 - Identify which stakeholders should receive the results  
 
 ::::::::::::::::::::::::::::::::::::
 
 Afterward, share your ideas with the group or on a shared board.  
+
+:::::::: solution
+
+Answers will vary. A sample answer for a monthly open science discussion group:
+
+- **Methods:** count attendance and returning members each month (numbers). Collect a short post-session survey with one open comment question (numbers and words).
+- **What to evaluate:** the discussion group's format and its topic choices.
+- **Who receives the results:** the hosting team, to change the program. The library's leadership or funders, to report on use.
+
+A common mistake is to measure only attendance. Attendance shows that people came, and it does not show whether they gained confidence with open science topics. A second method, such as an open comment, helps with that.
+
+::::::::
+
+:::::::: challenge
+
+## Check your understanding: Match the method to the question
+
+Which method best answers each question?
+
+1. Are people coming back?
+2. Did participants learn something?
+3. What would make the program better?
+
+A. Open comment on a post-session survey
+B. Pre- and post-session quiz
+C. Attendance and returning-member counts
+
+::::::: solution
+
+1 is C. 2 is B. 3 is A. Each method answers a different question, so a program usually needs more than one.
+
+:::::::
+
+::::::::
 
 ::::::::::::::::::::::::::::::::::::: challenge
 
