@@ -11,7 +11,7 @@ exercises: 20
 ::::::
 
 :::::: objectives
-- Review common assessment methods  
+- Identify common methods for assessing community engagement, such as surveys and outreach assessments  
 - Select methods for evaluating engagement strategies  
 - Choose methods for evaluating the overall program  
 ::::::
