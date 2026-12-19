@@ -21,7 +21,7 @@ carpentry_description: 'Lesson Description'
 title: 'Open Science Community of Practice' # FIXME
 
 # Date the lesson was created (YYYY-MM-DD, this is empty by default)
-created: ~ # 2025-01-01
+created: 2025-04-22
 
 # Comma-separated list of keywords for the lesson
 keywords: 'open science, data, lesson, The Carpentries, Library Carpentry' # FIXME

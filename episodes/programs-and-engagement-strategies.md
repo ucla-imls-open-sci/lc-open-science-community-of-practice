@@ -18,7 +18,7 @@ exercises: 20
 
 ::::::
 
-### Sample Programs and Topics  
+## Sample Programs and Topics  
 
 - [Open Meet Ups](https://uwopenmeetup.wordpress.com/) — regular discussions and event series  
 - [Open Incubator](https://www.lib.ncsu.edu/open-incubator) — hands-on workshop program  

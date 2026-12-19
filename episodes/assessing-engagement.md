@@ -16,7 +16,7 @@ exercises: 20
 - Choose methods for evaluating the overall program  
 ::::::
 
-### Sample Program: Symposium or Conference  
+## Sample Program: Symposium or Conference  
 
 ::: callout
 **Case Study: Symposium**  
