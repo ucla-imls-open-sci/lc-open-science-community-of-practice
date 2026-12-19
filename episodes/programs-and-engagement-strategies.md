@@ -12,13 +12,13 @@ exercises: 20
 ::::::
 
 :::::: objectives
-- Create program format and schedule
-- Choose a content format (e.g. discussion group, workshops, project incubator)
-- Choose an engagement strategy
+- Design a program with a format (in-person, virtual, or hybrid) and a schedule
+- Select a content format that fits your community, such as a discussion group, workshop, or project incubator
+- Select one asynchronous and one synchronous strategy for fostering connection in your community
 
 ::::::
 
-### Sample Programs and Topics  
+## Sample Programs and Topics  
 
 - [Open Meet Ups](https://uwopenmeetup.wordpress.com/) — regular discussions and event series  
 - [Open Incubator](https://www.lib.ncsu.edu/open-incubator) — hands-on workshop program  
